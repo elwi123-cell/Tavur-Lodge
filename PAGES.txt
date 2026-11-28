@@ -1,0 +1,30 @@
+01. Home — index.html
+02. About Tavur Lodge — about.html
+03. Rooms & Accommodation — rooms.html
+04. Room Types — room-types.html
+05. Rates & Packages — rates.html
+06. Reservations — booking.html
+07. Check-in & Check-out — check-in.html
+08. Facilities — facilities.html
+09. Dining — dining.html
+10. Guest Services — guest-services.html
+11. Business Stays — business-stays.html
+12. Long Stay Enquiries — long-stays.html
+13. Groups & Events — groups.html
+14. Kimbe & West New Britain — local-area.html
+15. Getting Here — getting-here.html
+16. Transport Enquiries — transport.html
+17. Guest Guidelines — guest-guidelines.html
+18. Guest Safety — safety.html
+19. Accessibility Enquiries — accessibility.html
+20. Family Stays — family-stays.html
+21. Contact — contact.html
+22. Frequently Asked Questions — faq.html
+23. Guest Feedback — reviews.html
+24. Offers & Specials — offers.html
+25. Gallery — gallery.html
+26. News & Updates — news.html
+27. Privacy Notice — privacy.html
+28. Terms of Stay — terms.html
+29. Careers & Employment — careers.html
+30. Site Map — site-map.html
